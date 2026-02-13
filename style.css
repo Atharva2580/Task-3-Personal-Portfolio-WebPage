@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background: #222;
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: orange;
+}
+
+.hero {
+    height: 50vh;
+    background: linear-gradient(45deg, #ff7e5f, #feb47b);
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero span {
+    color: black;
+}
+
+.hero button {
+    padding: 12px 25px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.hero button:hover {
+    background: white;
+    color: black;
+}
+
+section {
+    padding: 30px 25px;
+}
+
+#about, #projects, #contact {
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.project-box {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #ff7e5f;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+form button {
+    background: #222;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .project-box {
+        flex-direction: column;
+    }
+
+    header {
+        flex-direction: column;
+    }
+}
